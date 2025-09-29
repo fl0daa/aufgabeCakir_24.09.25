@@ -1,0 +1,5 @@
+print("======================================================")
+print("|| Name:                             Florian Möller ||")
+print("|| Schüler:  Fachinformatiker für Systemintegration ||")
+print("|| Betrieb:                             DAA Herford ||")
+print("======================================================")
